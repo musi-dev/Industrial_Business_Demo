@@ -1,0 +1,357 @@
+/* ── PRODUCTS PAGE ── */
+.products-page-hero {
+    background: var(--grad-hero);
+}
+
+.products-filter {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 44px;
+}
+
+.filter-btn {
+    padding: 9px 22px;
+    border-radius: var(--radius-sm);
+    /* font-family: 'Syne', sans-serif; */
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1.5px solid var(--border);
+    background: var(--bg-surface);
+    color: var(--text-muted);
+    transition: var(--transition);
+    letter-spacing: 0.2px;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+
+[data-theme="dark"] .filter-btn {
+    background: var(--bg-elevated);
+    border-color: var(--border);
+}
+
+.products-page-section {
+    padding: 72px 0 88px;
+    background: var(--bg-base);
+}
+
+.products-page-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+
+/* PRODUCT DETAIL */
+.detail-page {
+    padding-top: 72px;
+}
+
+.detail-hero-section {
+    background: var(--bg-subtle);
+    padding: 52px 0;
+}
+
+[data-theme="dark"] .detail-hero-section {
+    background: var(--bg-surface);
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.detail-breadcrumb {
+    margin-bottom: 32px;
+}
+
+.gallery-main {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow-md);
+}
+
+.gallery-main img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-thumbs {
+    display: flex;
+    gap: 10px;
+}
+
+.thumb {
+    width: 80px;
+    height: 70px;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border 0.2s ease;
+}
+
+.thumb.active {
+    border-color: var(--primary-light);
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.detail-info {
+    padding: 8px 0;
+}
+
+.detail-cat {
+    /* font-family: 'Syne', sans-serif; */
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.detail-info h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+    line-height: 1.18;
+}
+
+.detail-desc {
+    font-size: 15.5px;
+    color: var(--text-muted);
+    line-height: 1.82;
+    margin-bottom: 28px;
+}
+
+.detail-btns {
+    display: flex;
+    gap: 13px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.wa-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 26px;
+    background: #25d366;
+    color: #fff;
+    border: none;
+    border-radius: var(--radius);
+    /* font-family: 'Syne', sans-serif; */
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.wa-btn:hover {
+    background: #20b957;
+    transform: translateY(-2px);
+}
+
+.highlights {
+    background: var(--primary-xpale);
+    border-radius: var(--radius);
+    padding: 22px;
+    border: 1px solid var(--primary-pale);
+}
+
+[data-theme="dark"] .highlights {
+    background: var(--bg-elevated);
+    border-color: var(--border);
+}
+
+.highlights h4 {
+    /* font-family: 'Syne', sans-serif; */
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 13px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.highlights ul {
+    list-style: none;
+}
+
+.highlights li {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    padding: 5px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.highlights li::before {
+    content: '✓';
+    color: var(--primary-light);
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.spec-section {
+    padding: 68px 0;
+    background: var(--bg-surface);
+}
+
+.spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 28px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.spec-table th {
+    background: var(--primary);
+    color: #fff;
+    padding: 12px 18px;
+    text-align: left;
+    /* font-family: 'Syne', sans-serif; */
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.spec-table td {
+    padding: 11px 18px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.spec-table tr:nth-child(even) td {
+    background: var(--bg-subtle);
+}
+
+[data-theme="dark"] .spec-table tr:nth-child(even) td {
+    background: var(--bg-base);
+}
+
+.spec-table tr:hover td {
+    background: var(--primary-xpale);
+}
+
+[data-theme="dark"] .spec-table tr:hover td {
+    background: var(--primary-pale);
+}
+
+.spec-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 48px;
+}
+
+.spec-card {
+    padding: 24px;
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.spec-card.blue {
+    background: var(--indigo-pale);
+}
+
+.spec-card.green {
+    background: var(--primary-xpale);
+}
+
+.spec-card.gold {
+    background: var(--accent-pale);
+}
+
+[data-theme="dark"] .spec-card.blue {
+    background: var(--indigo-pale);
+}
+
+[data-theme="dark"] .spec-card.green {
+    background: var(--primary-pale);
+}
+
+[data-theme="dark"] .spec-card.gold {
+    background: var(--accent-pale);
+}
+
+.spec-card i {
+    font-size: 28px;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.spec-card.blue i {
+    color: var(--indigo);
+}
+
+.spec-card.green i {
+    color: var(--primary-light);
+}
+
+.spec-card.gold i {
+    color: var(--accent-deep);
+}
+
+[data-theme="dark"] .spec-card.blue i {
+    color: var(--indigo);
+}
+
+[data-theme="dark"] .spec-card.green i {
+    color: var(--primary);
+}
+
+[data-theme="dark"] .spec-card.gold i {
+    color: var(--accent);
+}
+
+.spec-card h4 {
+    /* font-family: 'Syne', sans-serif; */
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.spec-card p {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    line-height: 1.65;
+}
+
+@media (max-width: 768px) {
+    .products-page-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .spec-cards {
+        grid-template-columns: 1fr;
+    }
+}

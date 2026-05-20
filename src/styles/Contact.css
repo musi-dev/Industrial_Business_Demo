@@ -1,0 +1,365 @@
+/* ================================================
+   CONTACT PAGE — Contact.css
+   ================================================ */
+
+/* ── INFO CARDS ── */
+.c-info-section {
+  padding: 56px 0 0;
+}
+
+.c-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.c-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.c-reveal.c-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.c-info-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  border: 1.5px solid var(--border-subtle);
+  box-shadow: var(--shadow-xs);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.c-info-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+}
+
+.c-card-primary::after { background: var(--primary); }
+.c-card-teal::after    { background: var(--teal); }
+.c-card-accent::after  { background: var(--accent); }
+.c-card-indigo::after  { background: var(--indigo); }
+
+.c-info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-light);
+}
+
+.c-info-icon {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+
+.c-info-title {
+  /* font-family: 'Syne', sans-serif; */
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.c-info-line {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* ── MAIN SECTION ── */
+.c-main-section {
+  padding: 60px 0 90px;
+}
+
+.c-main-grid {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 48px;
+  align-items: start;
+}
+
+/* ── FORM ── */
+.c-form-wrap {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  padding: 48px 44px;
+  border: 1.5px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+
+.c-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group.has-error input,
+.form-group.has-error textarea,
+.form-group.has-error select {
+  border-color: var(--coral);
+  background: var(--coral-pale);
+}
+
+.c-error {
+  display: block;
+  font-size: 11.5px;
+  color: var(--coral);
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.c-submit-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 15px;
+  font-size: 15px;
+  margin-top: 8px;
+  position: relative;
+}
+
+.c-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.c-spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  margin-right: 8px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── SUCCESS ── */
+.c-success-box {
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.c-success-icon {
+  font-size: 52px;
+  margin-bottom: 18px;
+}
+
+.c-success-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.c-success-box p {
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+  max-width: 340px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ── SIDE ── */
+.c-side-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Map */
+.c-map-box {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1.5px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+
+.c-map-placeholder {
+  background: var(--bg-subtle);
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+  padding: 32px;
+}
+
+[data-theme="dark"] .c-map-placeholder {
+  background: var(--bg-elevated);
+}
+
+.c-map-icon {
+  font-size: 40px;
+  margin-bottom: 6px;
+}
+
+.c-map-placeholder p {
+  /* font-family: 'Syne', sans-serif; */
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.c-map-placeholder span {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.c-map-btn {
+  margin-top: 8px;
+}
+
+/* Quick links */
+.c-quicklinks {
+  background: var(--bg-surface);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border-subtle);
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+}
+
+.c-quicklinks h4 {
+  /* font-family: 'Syne', sans-serif; */
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  padding: 16px 20px 10px;
+}
+
+.c-qlink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 13px 20px;
+  background: none;
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  text-align: left;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.c-qlink:hover {
+  background: var(--primary-xpale);
+  color: var(--primary-light);
+  padding-left: 24px;
+}
+
+[data-theme="dark"] .c-qlink:hover {
+  background: var(--bg-elevated);
+}
+
+.c-qlink span {
+  font-size: 18px;
+}
+
+/* WhatsApp CTA */
+.c-wa-cta {
+  background: var(--bg-surface);
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border-subtle);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: var(--shadow-xs);
+}
+
+.c-wa-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.c-wa-icon {
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.c-wa-left strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.c-wa-left p {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.c-wa-btn {
+  flex-shrink: 0;
+  padding: 10px 20px;
+  font-size: 13px;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1100px) {
+  .c-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .c-side-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .c-map-box {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .c-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .c-form-wrap {
+    padding: 28px 20px;
+  }
+
+  .c-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .c-side-wrap {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .c-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
